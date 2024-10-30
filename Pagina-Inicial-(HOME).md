@@ -3,4 +3,4 @@ Na Página Inicial disponibilizamos tudo aquilo que o usuário pode fazer no apl
 
 Utilizando de APPBAR e BOTTOMNAVIGATIONBAR (e seus respectivos widgets como iconbuttons, text e icon) criamos uma interface facil de se entender e de se usar.
 
-No centro da tela temos iconbuttons que irao redirecionar o usuario para exercicios especificos que possam se de seu interesse 
+No centro da tela temos iconbuttons que irao redirecionar o usuario para exercicios especificos que possam se de seu interesse na pagina treinos que veremos mais para frente
